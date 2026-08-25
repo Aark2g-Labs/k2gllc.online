@@ -588,6 +588,20 @@ body[data-theme="light"] .hero-orb-b {
     var(--panel);
 }
 
+.app-icon {
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin-top: 20px;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+}
+
+.app-icon + h3 {
+  margin-top: 14px;
+}
+
 .product-topline {
   display: flex;
   align-items: center;
