@@ -1,34 +1,25 @@
-const express = require('express');
+const http = require('http');
 const path = require('path');
+const handler = require('serve-handler');
 
-const app = express();
 const PORT = process.env.PORT || 3000;
+const config = require('./serve.json');
 
-// Serve static assets with html extensions auto-resolution
-app.use(express.static(__dirname, { extensions: ['html', 'htm'] }));
+// papertrail.k2gllc.online is served from sites/papertrail; every other host
+// gets the main K2G LLC site, exactly as `serve .` did before.
+const SITES = {
+  'papertrail.k2gllc.online': path.join(__dirname, 'sites', 'papertrail'),
+};
+const MAIN = __dirname;
 
-// Route handlers for clean URLs
-app.get('/apps/papertrail/privacy', (req, res) => {
-  res.sendFile(path.join(__dirname, 'apps', 'papertrail', 'privacy', 'index.html'));
-});
-
-app.get('/apps/papertrail/support', (req, res) => {
-  res.sendFile(path.join(__dirname, 'apps', 'papertrail', 'support', 'index.html'));
-});
-
-app.get('/apps/papertrail', (req, res) => {
-  res.sendFile(path.join(__dirname, 'apps', 'papertrail', 'index.html'));
-});
-
-app.get('/apps', (req, res) => {
-  res.sendFile(path.join(__dirname, 'apps', 'index.html'));
-});
-
-// General fallback
-app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'index.html'));
-});
-
-app.listen(PORT, () => {
-  console.log(`K2G LLC server running on port ${PORT}`);
+http.createServer((req, res) => {
+  const host = (req.headers.host || '').split(':')[0].toLowerCase();
+  const site = SITES[host];
+  if (!site && /^\/sites(\/|$)/.test(req.url)) {
+    res.statusCode = 404;
+    return res.end('Not Found');
+  }
+  return handler(req, res, { ...config, public: site || MAIN });
+}).listen(PORT, () => {
+  console.log(`K2G LLC site listening on ${PORT}`);
 });

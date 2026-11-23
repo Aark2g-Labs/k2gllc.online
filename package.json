@@ -4,9 +4,10 @@
   "version": "1.0.0",
   "description": "Marketing site for K2G LLC",
   "scripts": {
-    "start": "npx -y serve . -l ${PORT:-3000}"
+    "start": "node server.js"
   },
   "dependencies": {
-    "serve": "^14.2.5"
+    "serve": "^14.2.5",
+    "serve-handler": "6.1.7"
   }
 }
