@@ -6,7 +6,7 @@
     <title>PaperTrail Privacy Policy | K2G LLC</title>
     <meta
       name="description"
-      content="PaperTrail Privacy Policy. Learn how PaperTrail protects your receipt data, local storage, camera permissions, and privacy."
+      content="PaperTrail Privacy Policy. Learn how PaperTrail protects your receipt data, local storage, household sharing, community price drops, and privacy."
     />
     <meta name="theme-color" content="#08111f" />
     <link rel="icon" type="image/png" href="/k2gllc-dark.png" />
@@ -66,7 +66,7 @@
             </div>
             <h1>Your receipt data, your privacy choices.</h1>
             <p class="hero-text">
-              PaperTrail starts receipt processing on your device and asks before sharing receipt data with optional third-party AI services.
+              PaperTrail keeps your receipts on your device and asks before sharing anything: with AI services, your household, or other shoppers.
             </p>
           </div>
         </section>
@@ -75,16 +75,16 @@
           <div class="company-layout">
             <div class="company-copy" style="max-width: 100%;">
               <p class="section-label">Privacy Policy</p>
-              <h2>Effective Date: July 28, 2026</h2>
-              
+              <h2>Effective Date: November 22, 2026</h2>
+
               <h3>1. Data We Collect</h3>
               <p>
-                When you add content, PaperTrail stores receipt images, recognized receipt text, merchant and purchase details, item records, product photos, warranty documents, and other attachments locally on your iOS device. If you create an account, PaperTrail also collects the name and email address you provide for authentication.
+                When you add content, PaperTrail stores receipt images, recognized receipt text, merchant and purchase details, item records, product photos, warranty documents, and other attachments locally on your iOS device. If you create an account, PaperTrail also collects the name and email address you provide for authentication. If you join a shared household or turn on community price drops, the data described in sections 6 and 8 is shared as explained there.
               </p>
 
               <h3>2. How We Collect Data</h3>
               <p>
-                You provide data by creating an account, entering purchase details, scanning with the camera, selecting content from Photos, or importing a file. Camera and photo-library access is used only for content you choose to add to PaperTrail.
+                You provide data by creating an account, entering purchase details, scanning with the camera, selecting content from Photos, or importing a file. Camera and photo-library access is used only for content you choose to add to PaperTrail, including shelf signs you scan for a price check.
               </p>
 
               <h3>3. Local Storage and Account Services</h3>
@@ -94,44 +94,58 @@
 
               <h3>4. On-Device Receipt Processing</h3>
               <p>
-                Receipt optical character recognition starts on your device using Apple's Vision framework. You can choose on-device-only processing. With that choice, PaperTrail does not send the receipt image or recognized receipt text to a third-party AI service.
+                Receipt optical character recognition starts on your device using Apple's Vision framework. You can choose on-device-only processing. With that choice, PaperTrail does not send the receipt image or recognized receipt text to a third-party AI service. Shelf signs you scan for a price check are read on your device and are never uploaded.
               </p>
 
               <h3>5. Optional Third-Party AI Processing</h3>
               <p>
-                Only after you explicitly select <strong>Allow AI Extraction</strong>, PaperTrail sends the receipt image and all text recognized on it to OpenRouter, Inc. OpenRouter routes the request to Google's Gemini 2.5 Flash AI model. Receipt data can include the merchant, date, purchased items, prices, totals, payment details, loyalty or account numbers, order numbers, and any other personal information visible on the receipt.
+                Only after you explicitly select <strong>Allow AI Extraction</strong>, PaperTrail sends the receipt image and all text recognized on it to OpenRouter, Inc., which routes the request to OpenAI's GPT-4.1 mini model hosted by Microsoft Azure. Receipt data can include the merchant, date, purchased items, prices, totals, payment details, loyalty or account numbers, order numbers, and any other personal information visible on the receipt.
               </p>
               <p>
-                OpenRouter and Google process this data only to return structured receipt details to PaperTrail. PaperTrail does not use this data for advertising, tracking, or user profiling. AI processing is optional, and on-device processing remains available if you do not grant permission.
-              </p>
-
-              <h3>6. Third-Party Protection and Retention</h3>
-              <p>
-                PaperTrail configures OpenRouter requests to deny provider data collection and require zero-data-retention routing. OpenRouter states that it does not retain prompts or responses unless logging is explicitly enabled, and the selected Google Vertex endpoints are identified by OpenRouter as zero-retention endpoints that do not train on prompts.
+                OpenRouter and Microsoft Azure process this data only to return structured receipt details to PaperTrail. PaperTrail does not use this data for advertising, tracking, or user profiling. AI processing is optional, and on-device processing remains available if you do not grant permission.
               </p>
               <p>
-                K2G LLC requires service providers that receive PaperTrail user data to provide the same or equal protection described in this policy and required by applicable data-protection law. Limited processing required for security, abuse prevention, billing, or legal compliance is governed by each provider's policy:
+                PaperTrail configures OpenRouter requests to deny provider data collection and require zero-data-retention routing. OpenRouter states that it does not retain prompts or responses unless logging is explicitly enabled, and Microsoft states that Azure-hosted model prompts are not used to train foundation models without permission. See the
                 <a class="inline-link" href="https://openrouter.ai/privacy/">OpenRouter Privacy Policy</a>,
                 <a class="inline-link" href="https://openrouter.ai/docs/guides/features/zdr">OpenRouter Zero Data Retention</a>, and
-                <a class="inline-link" href="https://ai.google.dev/gemini-api/docs/zdr">Google Gemini API Data Use</a>.
+                <a class="inline-link" href="https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy">Microsoft Azure AI Data Privacy</a>.
               </p>
 
-              <h3>7. Consent and Your Choices</h3>
+              <h3>6. Shared Households</h3>
               <p>
-                Before the first AI-enhanced receipt extraction, PaperTrail identifies the data and recipients described above and asks for your permission. Nothing is sent to OpenRouter or Google unless you affirmatively allow AI extraction. You can withhold permission, choose on-device-only processing, or revoke permission later under Settings &rarr; Receipt Intelligence.
+                If you create or join a shared household, receipts you choose to share are uploaded to Google Firebase (Cloud Firestore and Cloud Storage) so other members of that household can see them. This includes the item and purchase details you entered, the receipt image and attached files, and your display name as the person who added them. Only members of the household can access this data. A receipt you share stays available to the household, including after you leave it. To have shared household data deleted, contact us at the address below.
               </p>
 
-              <h3>8. Data Retention, Deletion, and Export</h3>
+              <h3>7. Subscriptions and Purchase Processing</h3>
               <p>
-                Local records remain on your device until you delete them or remove the app. You can export your app data or delete all local records from Settings. If you created an account, you can use Settings &rarr; Delete Account to delete the account and its Firebase Authentication information. AI receipt inputs are processed transiently under the zero-data-retention configuration described above.
+                If you view, purchase, or restore PaperTrail Plus, PaperTrail uses RevenueCat to manage subscription access. RevenueCat receives a PaperTrail app user identifier and App Store purchase information such as product, transaction, subscription status, and storefront data. This is used only to complete purchases, restore access, manage entitlements, prevent fraud, and provide support. Apple processes payment information; PaperTrail never receives your full payment-card details. See the
+                <a class="inline-link" href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.
               </p>
 
-              <h3>9. Sale, Advertising, and Tracking</h3>
+              <h3>8. Optional Community Price Drops</h3>
+              <p>
+                Costco price checks run on your device: PaperTrail compares what you paid with a price you scan or enter, and nothing is shared. If you separately turn on <strong>Community price drops</strong>, PaperTrail sends four values for each eligible purchase you added yourself: the warehouse number, the store item number, the price you paid, and the purchase date. Your name, email, account, receipt images, and other items are never sent.
+              </p>
+              <p>
+                These values are stored on PaperTrail's servers (Google Firebase) under a one-way hash of your account identifier, used only so your own purchases are not shown back to you. They are used solely to tell other opted-in users at the same warehouse that a lower price was paid, and are deleted automatically after 45 days. You can turn this off at any time in the price check screen; PaperTrail then stops sending and checking prices.
+              </p>
+
+              <h3>9. Consent and Your Choices</h3>
+              <p>
+                Before the first AI-enhanced receipt extraction, PaperTrail identifies the data and recipients described above and asks for your permission. Nothing is sent to OpenRouter unless you affirmatively allow AI extraction. You can withhold permission, choose on-device-only processing, or revoke permission later under Settings &rarr; Receipt Intelligence. Household sharing and community price drops are also off unless you turn them on.
+              </p>
+
+              <h3>10. Data Retention, Deletion, and Export</h3>
+              <p>
+                Local records remain on your device until you delete them or remove the app. You can export your app data or delete all local records from Settings. If you created an account, you can use Settings &rarr; Delete Account to delete the account and its Firebase Authentication information. Receipts already shared with a household remain with that household unless you ask us to delete them. AI receipt inputs are processed transiently under the zero-data-retention configuration described above. Community price observations expire after 45 days.
+              </p>
+
+              <h3>11. Sale, Advertising, and Tracking</h3>
               <p>
                 K2G LLC does not sell or rent your personal data and does not share it with third parties for targeted advertising or cross-app tracking.
               </p>
 
-              <h3>10. Contact Us</h3>
+              <h3>12. Contact Us</h3>
               <p>
                 If you have any questions regarding this Privacy Policy, please contact K2G LLC at 
                 <a class="inline-link" href="mailto:contact@k2gllc.online">contact@k2gllc.online</a>.
