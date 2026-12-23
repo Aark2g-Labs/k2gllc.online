@@ -1,17 +1,19 @@
 # PaperTrail
 
-> PaperTrail: AI PurchaseTracker is an iPhone receipt scanner, purchase organizer, and warranty tracker by K2G LLC.
+> PaperTrail: AI PurchaseTracker is an iPhone receipt scanner by K2G LLC. It tracks purchases, return dates and warranties, and helps Costco members spot price drops they may get refunded.
 
 ## Official sources
-- [App homepage](https://papertrail.k2gllc.online/): Features, usage, and download link.
+- [App homepage](https://papertrail.k2gllc.online/): Features and download link.
 - [App Store](https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075): Current compatibility, pricing, and availability.
-- [Privacy policy](https://papertrail.k2gllc.online/privacy/): Data handling, optional AI, consent, deletion, and export.
+- [Privacy policy](https://papertrail.k2gllc.online/privacy/): Data handling, optional AI, ads, analytics, deletion, and export.
 - [Support](https://papertrail.k2gllc.online/support/): Product support.
 
 ## App facts
 - Designed for iPhone; requires iOS 17.5 or later.
-- Free to download with in-app purchases. Current prices are on the App Store.
-- Scans receipt images with on-device Apple Vision OCR; optional AI extraction requires permission.
-- Organizes receipts by merchant and tracks purchase items, warranty dates, and return deadlines.
-- Supports product photos, manuals, appliance details, spending insights, household sharing and to-dos, and JSON export.
-- Read the privacy policy for account services and third-party AI processing details.
+- Free to download with in-app purchases. Includes 5 AI scans a month; PaperTrail Plus raises this to 100. On-device scanning has no monthly limit.
+- Reads receipts on the iPhone; AI scanning is optional and requires permission.
+- Price Check compares Costco shelf signs with purchases from the last 30 days. Refunds are decided by the store. PaperTrail is not affiliated with or endorsed by Costco Wholesale.
+- Tracks return deadlines, warranties and service dates, with reminders.
+- Shows spending by category, store and month.
+- Households can share receipts, to-dos, important numbers and documents.
+- Records are kept on the iPhone. Receipts are uploaded only when shared with a household or when AI scanning is on.
