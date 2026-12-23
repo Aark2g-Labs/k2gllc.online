@@ -12,6 +12,8 @@
 <link rel="icon" href="/assets/icon-48.png" type="image/png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<script src="/site.js" defer></script>
+<script src="/toys.js" defer></script>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="PaperTrail app facts">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PaperTrail">
@@ -23,83 +25,128 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PaperTrail's Super Saver mascot beside the words Keep the purchase. Lose the paperwork.">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://papertrail.k2gllc.online/#organization", "name": "K2G LLC", "url": "https://k2gllc.online/"}, {"@type": "WebSite", "@id": "https://papertrail.k2gllc.online/#website", "name": "PaperTrail", "url": "https://papertrail.k2gllc.online/", "publisher": {"@id": "https://papertrail.k2gllc.online/#organization"}}, {"@type": "MobileApplication", "@id": "https://papertrail.k2gllc.online/#app", "name": "PaperTrail: AI PurchaseTracker", "alternateName": "PaperTrail", "description": "Scan receipts, never miss a return or warranty date, and get money back when Costco prices drop. PaperTrail is free to download for iPhone.", "url": "https://papertrail.k2gllc.online/", "operatingSystem": "iOS 17.5 or later", "applicationCategory": "UtilitiesApplication", "image": "https://papertrail.k2gllc.online/assets/icon-512.png", "screenshot": ["https://papertrail.k2gllc.online/assets/home.webp", "https://papertrail.k2gllc.online/assets/drop.webp", "https://papertrail.k2gllc.online/assets/scan.webp", "https://papertrail.k2gllc.online/assets/items.webp", "https://papertrail.k2gllc.online/assets/analytics.webp"], "installUrl": "https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075", "sameAs": ["https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075"], "publisher": {"@id": "https://papertrail.k2gllc.online/#organization"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075", "description": "Free to download. In-app purchases available."}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is PaperTrail free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It's free to download and use, and includes 5 AI scans a month. Scanning on your iPhone without AI has no monthly limit. PaperTrail Plus is an optional subscription that raises AI scans to 100 a month. Current prices are on the App Store."}}, {"@type": "Question", "name": "How do Costco price drops work?", "acceptedAnswer": {"@type": "Answer", "text": "Costco may refund the difference when an item's price drops within 30 days of your purchase. PaperTrail shows which of your purchases may qualify and how long you have left to ask. The final decision is always Costco's."}}, {"@type": "Question", "name": "Does it only work with Costco?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can scan and keep receipts from any store, with return dates, warranties and spending. Price Check is the only part that's just for Costco."}}, {"@type": "Question", "name": "Where are my receipts kept?", "acceptedAnswer": {"@type": "Answer", "text": "On your iPhone. A receipt is uploaded only if you share it with your household or turn on AI scanning."}}, {"@type": "Question", "name": "Can I share with my family?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Create or join a household to share receipts, to-dos, important numbers and documents with the people you live with."}}, {"@type": "Question", "name": "Which iPhones does it work on?", "acceptedAnswer": {"@type": "Answer", "text": "Any iPhone running iOS 17.5 or later."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://papertrail.k2gllc.online/#organization", "name": "K2G LLC", "url": "https://k2gllc.online/"}, {"@type": "WebSite", "@id": "https://papertrail.k2gllc.online/#website", "name": "PaperTrail", "url": "https://papertrail.k2gllc.online/", "publisher": {"@id": "https://papertrail.k2gllc.online/#organization"}}, {"@type": "MobileApplication", "@id": "https://papertrail.k2gllc.online/#app", "name": "PaperTrail: AI PurchaseTracker", "alternateName": "PaperTrail", "description": "Scan receipts, never miss a return or warranty date, and get money back when Costco prices drop. PaperTrail is free to download for iPhone.", "url": "https://papertrail.k2gllc.online/", "operatingSystem": "iOS 17.5 or later", "applicationCategory": "UtilitiesApplication", "image": "https://papertrail.k2gllc.online/assets/icon-512.png", "screenshot": ["https://papertrail.k2gllc.online/assets/home.webp", "https://papertrail.k2gllc.online/assets/items.webp", "https://papertrail.k2gllc.online/assets/analytics.webp"], "installUrl": "https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075", "sameAs": ["https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075"], "publisher": {"@id": "https://papertrail.k2gllc.online/#organization"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075", "description": "Free to download. In-app purchases available."}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is PaperTrail free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It's free to download and use, and includes 5 AI scans a month. Scanning on your iPhone without AI has no monthly limit. PaperTrail Plus is an optional subscription that raises AI scans to 100 a month. Current prices are on the App Store."}}, {"@type": "Question", "name": "How do Costco price drops work?", "acceptedAnswer": {"@type": "Answer", "text": "Costco may refund the difference when an item's price drops within 30 days of your purchase. PaperTrail shows which of your purchases may qualify and how long you have left to ask. The final decision is always Costco's."}}, {"@type": "Question", "name": "Does it only work with Costco?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can scan and keep receipts from any store, with return dates, warranties and spending. Price Check is the only part that's just for Costco."}}, {"@type": "Question", "name": "Where are my receipts kept?", "acceptedAnswer": {"@type": "Answer", "text": "On your iPhone. A receipt is uploaded only if you share it with your household or turn on AI scanning."}}, {"@type": "Question", "name": "Can I share with my family?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Create or join a household to share receipts, to-dos, important numbers and documents with the people you live with."}}, {"@type": "Question", "name": "Which iPhones does it work on?", "acceptedAnswer": {"@type": "Answer", "text": "Any iPhone running iOS 17.5 or later."}}]}]}</script>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="/"><img src="/assets/apple-touch-icon.png" alt="" width="40" height="40">PaperTrail</a><nav aria-label="Main"><a href="#price-check">Price Check</a><a href="#features">Features</a><a href="#questions">Questions</a></nav><a class="button" href="https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075">Get the app</a></div></header>
+<header><div class="wrap"><a class="brand" href="/"><img src="/assets/apple-touch-icon.png" alt="" width="40" height="40">PaperTrail</a><nav aria-label="Main"><a href="#scan">Scanning</a><a href="#price-check">Costco prices</a><a href="#features">Features</a><a href="#questions">Questions</a></nav><a class="button" href="https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075">Get the app</a></div></header>
 <main>
 <section class="hero"><div class="wrap">
   <div class="hero-copy">
-    <h1>Keep the purchase. <span>Lose the paperwork.</span></h1>
-    <p class="lede">Scan a receipt and PaperTrail fills in the store, items and prices. Then it watches your return dates, warranties and Costco price drops for you.</p>
-    <div><a class="badge" href="https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="180" height="60"></a></div>
-    <p class="small">Free to download for iPhone. In-app purchases available.</p>
+    <h1><span>Keep the purchase.</span> <span>Lose the paperwork.</span></h1>
+    <p class="lede">PaperTrail is an iPhone app that reads your receipts, reminds you before returns and warranties run out, and finds Costco price drops you can ask to have refunded.</p>
+    <a class="badge" href="https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="180" height="60"></a>
+    <p class="small">Free to download. In-app purchases available.</p>
   </div>
-  <div class="hero-art"><div class="phone"><img src="/assets/home.webp" alt="PaperTrail's home screen with a search box, items, warranties and returns coming up, and recent purchases" width="720" height="1565" fetchpriority="high"></div><img class="saver" src="/assets/saver-fly.webp" alt="" width="720" height="720"></div>
+  <div class="hero-art">
+    <div class="phone" data-depth="-0.12"><img src="/assets/home.webp" alt="PaperTrail's home screen with a search box, items, and warranties and returns coming up" width="720" height="1565"></div>
+    <div class="saver" data-hero="welcome" data-cheers data-seconds="3.2" data-once data-next="idle" aria-hidden="true"><img src="/assets/motion/welcome-still.webp" alt="" width="400" height="400"></div>
+    <p class="bubble" aria-live="polite">Drop your loose receipts in here.</p>
+  </div>
+  <div><div class="slip one" style="left:41%;top:6%" data-x="-40" data-y="-460" data-turn="-70"><button type="button" aria-label="Put the hardware store receipt in the wallet" data-total="12.78" style="--r:-9deg"><b>HARDWARE</b><span><i style="font-style:normal">Paint roller</i>8.49</span><span><i style="font-style:normal">Masking tape</i>4.29</span><span><i style="font-style:normal">TOTAL</i>12.78</span></button></div><div class="slip two" style="right:-3%;top:2%" data-x="420" data-y="-300" data-turn="80"><button type="button" aria-label="Put the bookshop receipt in the wallet" data-total="23.49" style="--r:11deg"><b>BOOKSHOP</b><span><i style="font-style:normal">Paperback</i>16.99</span><span><i style="font-style:normal">Notebook</i>6.50</span><span><i style="font-style:normal">TOTAL</i>23.49</span></button></div><div class="slip far" style="right:-7%;top:56%" data-x="520" data-y="-160" data-turn="-95"><button type="button" aria-label="Put the pharmacy receipt in the wallet" data-total="15.78" style="--r:-7deg"><b>PHARMACY</b><span><i style="font-style:normal">Sunscreen</i>11.99</span><span><i style="font-style:normal">Toothpaste</i>3.79</span><span><i style="font-style:normal">TOTAL</i>15.78</span></button></div><div class="slip low far" style="left:44%;top:74%" data-x="-90" data-y="340" data-turn="110"><button type="button" aria-label="Put the garden center receipt in the wallet" data-total="13.48" style="--r:8deg"><b>GARDEN CENTER</b><span><i style="font-style:normal">Potting soil</i>9.99</span><span><i style="font-style:normal">Basil</i>3.49</span><span><i style="font-style:normal">TOTAL</i>13.48</span></button></div></div>
 </div></section>
+
+<section class="scan" id="scan"><div class="pin"><div class="wrap">
+  <h2>Scan the receipt. The typing is done.</h2>
+</div><div class="wrap"><div class="bench">
+  <div class="paper" aria-hidden="true">
+    <header><b>CORNER MARKET</b><br>Dec 20, 2026</header>
+    <div data-line><span>Organic eggs</span><span>7.49</span></div><div data-line><span>Sourdough bread</span><span>4.25</span></div><div data-line><span>Olive oil</span><span>12.99</span></div><div data-line><span>Coffee beans</span><span>14.50</span></div>
+    <div data-line class="sum"><span>TOTAL</span><span>39.23</span></div>
+    <div class="beam"></div>
+  </div>
+  <div class="saver" data-hero="scanPhoto" data-cheers data-seconds="2.2" aria-hidden="true"><img src="/assets/motion/scanPhoto-still.webp" alt="" width="400" height="400"></div>
+  <div class="found">
+    <div class="title">Corner Market <span>Dec 20, 2026</span></div>
+    <div data-line><span>Organic eggs</span><span>$7.49</span></div><div data-line><span>Sourdough bread</span><span>$4.25</span></div><div data-line><span>Olive oil</span><span>$12.99</span></div><div data-line><span>Coffee beans</span><span>$14.50</span></div>
+    <div data-line class="sum"><span>Total</span><span>$39.23</span></div>
+  </div>
+</div></div><div class="wrap">
+  <p class="after">Use the camera, a photo or a file. You check the details before they're saved.</p>
+</div></div></section>
 
 <section class="price" id="price-check"><div class="wrap">
-  <div>
-    <h2>Price dropped after you bought it? <span>Get the difference back.</span></h2>
-    <p class="lede">Costco may refund the difference when a price drops within 30 days. PaperTrail remembers what you paid and how long you have left to ask.</p>
-    <ol class="steps">
-      <li><div><b>Scan your Costco receipt</b><p>Item numbers and prices are saved with each purchase.</p></div></li>
-      <li><div><b>Scan a shelf sign next time you shop</b><p>Several items on one sign? They're all checked at once.</p></div></li>
-      <li><div><b>Ask at the membership counter</b><p>You'll see how much to ask for, and get a reminder before your 30 days run out.</p></div></li>
-    </ol>
-  </div>
-  <div class="receipt-art">
-    <div class="receipt">
-      <h3>Puffer jacket</h3>
-      <dl><div><dt>You paid</dt><dd>$19.99</dd></div><div><dt>Today's price</dt><dd>$14.99</dd></div><div class="total"><dt>Money back</dt><dd>$5.00</dd></div></dl>
-      <p>Example. Refunds are decided by the store.</p>
+  <div class="main">
+    <div>
+      <h2>Costco dropped the price after you bought it</h2>
+      <p class="lede">Costco may refund the difference within 30 days of your purchase. PaperTrail remembers what you paid and how many days you have left.</p>
+      <dl class="sums"><div><dt>You paid</dt><dd>$24.99</dd></div><div><dt>Sign says</dt><dd id="sign">$19.99</dd></div><div class="back"><dt>Ask for</dt><dd id="ask">$5.00 back</dd></div></dl>
     </div>
-    <img class="saver" src="/assets/saver-proud.webp" alt="" width="720" height="720" loading="lazy">
+    <div class="rig" style="--off:5">
+      <div class="saver" data-hero="idle" data-seconds="2.6" aria-hidden="true"><img src="/assets/motion/idle-still.webp" alt="" width="400" height="400"></div>
+      <div class="tag" aria-hidden="true"><i class="cord"></i><div class="card"><s>$24.99</s><b>$19.99</b><small>Pull down</small></div></div>
+      <input type="range" min="0" max="10" value="5" aria-label="How far the price has dropped">
+    </div>
   </div>
+  <div class="window">
+    <div class="dial" style="--turn:.2">
+      <svg class="ring" viewBox="0 0 340 340" aria-hidden="true"><circle class="track" cx="170" cy="170" r="150"/><circle class="gone" cx="170" cy="170" r="150" pathLength="1"/><g class="knob"><circle cx="170" cy="20" r="17"/></g><circle class="grab" cx="170" cy="170" r="150"/></svg>
+      <div class="saver" data-hero="idle" data-seconds="2.6" aria-hidden="true"><img src="/assets/motion/idle-still.webp" alt="" width="400" height="400"></div>
+      <input type="range" min="0" max="31" value="6" aria-label="Days since you bought it">
+    </div>
+    <div>
+      <h3 id="day">Day 6</h3>
+      <p class="left" id="left">24 days left</p>
+      <p id="advice">Check the sign the next time you're in the store.</p>
+      <p class="hint">Turn the dial to see the 30 days run down.</p>
+    </div>
+  </div>
+  <ol class="how">
+    <li><h3>Scan your Costco receipt</h3><p>Item numbers and prices are saved with each purchase.</p></li>
+    <li><h3>Scan a sign on your next visit</h3><p>If a sign lists several items, they're all checked at once.</p></li>
+    <li><h3>Ask at the membership counter</h3><p>The app shows how much to ask for and reminds you before the 30 days end.</p></li>
+  </ol>
+  <p class="fine">Refunds are decided by the store. Prices above are an example. Reminders are for Costco purchases of $20 or more.</p>
 </div></section>
 
-<section class="features" id="features"><div class="wrap">
-  <h2>Everything you buy, looked after.</h2>
-  <div class="row">
-    <div class="copy"><h3>Scan it once. Skip the typing.</h3><p>Use your camera, choose a photo or import a file. Items, prices, discounts and quantities are filled in, ready for you to check.</p><p>In a hurry? Scan &amp; Go saves the receipt and reads it in the background.</p></div>
-    <div class="stage mint"><div class="phone"><img src="/assets/scan.webp" alt="PaperTrail reading a receipt, with a progress bar and checklist" width="720" height="1565" loading="lazy"></div></div>
-  </div>
-  <div class="row flip">
-    <div class="copy"><h3>Know before the return window closes.</h3><p>Get reminders for return deadlines, warranties and service dates, while there's still time to do something about them.</p><p>Keep product photos, manuals and warranty papers with the item they belong to.</p></div>
-    <div class="stage cream"><div class="phone"><img src="/assets/items.webp" alt="A list of purchases in PaperTrail, with one marked Return Soon" width="720" height="1565" loading="lazy"></div><img class="saver" src="/assets/saver-dates.webp" alt="" width="720" height="720" loading="lazy"></div>
-  </div>
-  <div class="row">
-    <div class="copy"><h3>See where your money goes.</h3><p>View your spending by category, store and month, or search for anything you've bought and find it in seconds.</p></div>
-    <div class="stage mint"><div class="phone"><img src="/assets/analytics.webp" alt="PaperTrail's spending page with totals and a chart by category" width="720" height="1565" loading="lazy"></div></div>
-  </div>
-  <div class="pair">
-    <div><h3>One household, one place</h3><p>Share receipts, to-dos, important numbers and documents with the people you live with. Get a reminder when you're near a place on your to-do list.</p></div>
-    <div><h3>Free, with room to grow</h3><p>Scanning on your iPhone has no monthly limit, and you get 5 AI scans a month for tricky receipts. PaperTrail Plus raises that to 100.</p></div>
-  </div>
-</div></section>
-
-<section class="private"><div class="wrap">
-  <img class="saver" src="/assets/saver-rest.webp" alt="" width="720" height="720" loading="lazy">
+<section class="tour" id="features"><div class="wrap">
   <div>
-    <h2>Your receipts stay yours.</h2>
+    <article class="step"><div class="saver" data-hero="deadlines" data-seconds="2.6" aria-hidden="true"><img src="/assets/motion/deadlines-still.webp" alt="" width="400" height="400"></div><div><h2>Returns and warranties</h2><p>Get a reminder before a return window, warranty or service date passes. Keep the manual, warranty papers and product photos with the item.</p></div><div class="phone low"><img src="/assets/items.webp" alt="A list of purchases in PaperTrail, with an espresso machine marked Return Soon" width="720" height="1565" loading="lazy"></div></article>
+    <article class="step"><div class="saver" data-hero="insights" data-seconds="2.6" aria-hidden="true"><img src="/assets/motion/insights-still.webp" alt="" width="400" height="400"></div><div><h2>Spending</h2><p>See totals by category, store and month. Search everything you've bought.</p></div><div class="phone"><img src="/assets/analytics.webp" alt="PaperTrail's spending page with totals and a chart by category" width="720" height="1565" loading="lazy"></div></article>
+    <article class="step"><div class="saver" data-hero="household" data-seconds="2.6" aria-hidden="true"><img src="/assets/motion/household-still.webp" alt="" width="400" height="400"></div><div><h2>Household</h2><p>Share receipts, to-dos, important numbers and documents with the people you live with.</p></div><div class="phone"><img src="/assets/home.webp" alt="PaperTrail's home screen with a search box, items, and warranties and returns coming up" width="720" height="1565" loading="lazy"></div></article>
+  </div>
+  <div class="screens phone"><img src="/assets/items.webp" alt="A list of purchases in PaperTrail, with an espresso machine marked Return Soon" width="720" height="1565" loading="lazy"><img src="/assets/analytics.webp" alt="PaperTrail's spending page with totals and a chart by category" width="720" height="1565" loading="lazy"><img src="/assets/home.webp" alt="PaperTrail's home screen with a search box, items, and warranties and returns coming up" width="720" height="1565" loading="lazy"></div>
+</div></section>
+
+<section class="facts"><div class="wrap">
+  <div>
+    <h2>Privacy</h2>
     <ul>
       <li>Your records are kept on your iPhone.</li>
       <li>Receipts are uploaded only if you share them with a household or turn on AI scanning.</li>
       <li>You can lock the app with Face ID.</li>
-      <li>Export your data or delete it at any time.</li>
+      <li>You can export or delete your data at any time.</li>
     </ul>
     <a href="/privacy/">Read the privacy policy</a>
+  </div>
+  <div>
+    <h2>Free and Plus</h2>
+    <table>
+      <thead><tr><td></td><th scope="col">Free</th><th scope="col">Plus</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">On-device scans</th><td>No monthly limit</td><td>No monthly limit</td></tr>
+        <tr><th scope="row">AI scans</th><td>5 a month</td><td>100 a month</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Plus is an optional subscription that renews automatically until you cancel. Current prices are on the App Store.</p>
   </div>
 </div></section>
 
 <section class="faq" id="questions"><div class="wrap">
-  <h2>Good questions</h2>
+  <h2>Questions</h2>
   <div><details><summary>Is PaperTrail free?</summary><p>Yes. It's free to download and use, and includes 5 AI scans a month. Scanning on your iPhone without AI has no monthly limit. PaperTrail Plus is an optional subscription that raises AI scans to 100 a month. Current prices are on the App Store.</p></details><details><summary>How do Costco price drops work?</summary><p>Costco may refund the difference when an item's price drops within 30 days of your purchase. PaperTrail shows which of your purchases may qualify and how long you have left to ask. The final decision is always Costco's.</p></details><details><summary>Does it only work with Costco?</summary><p>No. You can scan and keep receipts from any store, with return dates, warranties and spending. Price Check is the only part that's just for Costco.</p></details><details><summary>Where are my receipts kept?</summary><p>On your iPhone. A receipt is uploaded only if you share it with your household or turn on AI scanning.</p></details><details><summary>Can I share with my family?</summary><p>Yes. Create or join a household to share receipts, to-dos, important numbers and documents with the people you live with.</p></details><details><summary>Which iPhones does it work on?</summary><p>Any iPhone running iOS 17.5 or later.</p></details></div>
 </div></section>
 
 <section class="closing"><div class="wrap">
-  <div><h2>Your next receipt is a good place to start.</h2><a class="badge" href="https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="180" height="60"></a></div>
-  <img class="saver" src="/assets/saver-saved.webp" alt="" width="720" height="720" loading="lazy">
+  <div><h2>Start with the receipt in your pocket.</h2><a class="badge" href="https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="180" height="60"></a></div>
+  <div class="desk">
+    <div class="saver" data-hero="success" data-cheers data-seconds="2.0" data-once aria-hidden="true"><img src="/assets/motion/success-still.webp" alt="" width="400" height="400"></div>
+    <div class="printer"><div class="slot"></div><div class="feed"><div class="ticket">
+      <b>PAPERTRAIL</b><span class="when">Your visit <time></time></span>
+      <div class="lines"></div>
+      <div class="sum"><span>TOTAL</span><span>$0.00</span></div>
+      <p>Made in your browser. Not saved or sent anywhere.</p>
+    </div></div></div>
+  </div>
 </div></section>
 </main>
 <footer><div class="wrap"><div class="top"><a class="brand" href="/"><img src="/assets/apple-touch-icon.png" alt="" width="40" height="40">PaperTrail</a><a href="https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075">App Store</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a><a href="https://k2gllc.online/">K2G LLC</a></div>
