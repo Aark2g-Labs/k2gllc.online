@@ -5,10 +5,11 @@ const handler = require('serve-handler');
 const PORT = process.env.PORT || 3000;
 const config = require('./serve.json');
 
-// papertrail.k2gllc.online is served from sites/papertrail; every other host
+// Each app address is served from its folder in sites; every other host
 // gets the main K2G LLC site, exactly as `serve .` did before.
 const SITES = {
   'papertrail.k2gllc.online': path.join(__dirname, 'sites', 'papertrail'),
+  'laya.k2gllc.online': path.join(__dirname, 'sites', 'laya'),
 };
 const MAIN = __dirname;
 

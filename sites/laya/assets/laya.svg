@@ -1,0 +1,4 @@
+<svg class="brand-wordmark" width="250" height="106" viewBox="0 0 250 106" role="img" aria-label="Laya" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="layaDot-header" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#41C8CC"/><stop offset="100%" stop-color="#6654F5"/></linearGradient></defs>
+<g fill="none" stroke="#fffdf9" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M13 12V66Q13 77 22 77"/><circle cx="62" cy="55" r="22"/><path d="M84 53V77"/><path d="M103 32L126 68M152 32L124 85"/><circle cx="184" cy="55" r="22"/><path d="M206 53V77"/></g>
+<ellipse cx="117" cy="87" rx="16" ry="11" transform="rotate(-24 117 87)" fill="#fffdf9"/>
+<circle cx="233" cy="77" r="10" fill="url(#layaDot-header)" class="brand-dot"/></svg>
