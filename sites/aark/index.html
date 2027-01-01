@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aark – IPTV Player for Apple TV</title>
+<meta name="description" content="Bring your playlist to Apple TV. Browse the guide, watch up to four live channels and pick up where you left off with Aark.">
+<link rel="canonical" href="https://aark.k2gllc.online/">
+<link rel="stylesheet" href="style.css"></head>
+<body class="home">
+<header><a href="./"><img src="logo.webp" alt="Aark home"></a>
+<nav><a href="support/">Support</a><a href="privacy/">Privacy</a></nav></header>
+<main>
+<div class="hero"><section><strong>IPTV player for Apple TV</strong>
+<h1>Your playlist.<br><span>Your prime time.</span></h1>
+<p>Find tonight’s game, catch up on a series or watch four live channels at once. Bring your own playlist and settle in.</p>
+<a class="button" href="support/">Set up your playlist &nbsp; →</a></section>
+<figure><div class="tv"><img id="screen" src="Movies.webp" alt="Movies in Aark with demo titles" width="1920" height="1080"></div>
+<figcaption aria-label="App previews"><button aria-pressed="true">Movies</button><button>Guide</button><button>Channels</button><button>Series</button><button>Search</button></figcaption></figure></div>
+<div class="features">
+<section><strong>01 &nbsp; / &nbsp; Live TV</strong><h2>Follow every game</h2><p>Save a multiview lineup and switch audio between games with your remote.</p></section>
+<section><strong>02 &nbsp; / &nbsp; Library</strong><h2>Keep favorites close</h2><p>Hold Select to pin movie categories. Search channels, movies and series as you type.</p></section>
+<section><strong>03 &nbsp; / &nbsp; Profiles</strong><h2>Resume on another TV</h2><p>Turn on iCloud sync to carry your favorites and viewing progress between Apple TVs.</p></section>
+</div>
+<aside>Aark plays content you have permission to access. You supply the playlist. Channels, movies and subscriptions aren’t included. Guide data and simultaneous streams depend on your provider. Previews show demo content.</aside>
+</main><footer><span>Aark for Apple TV</span><a href="support/">Get help</a></footer>
+<script>
+const screenImage = document.querySelector('#screen');
+const buttons = document.querySelectorAll('figcaption button');
+for (const button of buttons) button.onclick = () => {
+  for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+  screenImage.src = button.textContent + '.webp';
+  screenImage.alt = button.textContent + ' in Aark with demo content';
+};
+</script></body></html>
