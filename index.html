@@ -1,378 +1,656 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>K2G LLC | AI-Powered Web and Mobile Apps</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>K2G Labs | AI Web and Mobile Apps by K2G LLC</title>
     <meta
       name="description"
-      content="K2G LLC builds AI-powered web apps and mobile products. Explore Pitch Connect, Matchday, PaperTrail, and software consulting services."
+      content="Explore six K2G Labs apps in an interactive miniature town, or work with K2G LLC to build AI web apps, mobile products and operations software."
     />
     <meta
-      name="keywords"
-      content="K2G LLC, AI consulting, mobile app development, web app development, Pitch Connect, Matchday, PaperTrail"
-    />
-    <meta name="theme-color" content="#08111f" />
-    <meta property="og:title" content="K2G LLC" />
-    <meta
-      property="og:description"
-      content="Parent company behind AI-powered products for sports, operations, and mobile experiences."
+      property="og:title"
+      content="K2G Labs | Apps and software consulting"
     />
     <meta property="og:type" content="website" />
-    <link id="site-icon" rel="icon" type="image/png" href="./k2gllc-dark.png" />
-    <link rel="shortcut icon" href="./k2gllc-dark.png" />
-    <link id="apple-touch-icon" rel="apple-touch-icon" href="./k2gllc-light.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css" />
+    <meta name="theme-color" content="#f3d9c8" />
+    <link rel="icon" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/k2gllc-light.png" />
+    <link rel="stylesheet" href="/home/site.css" />
+    <script defer src="/home/three-0.149.min.js"></script>
+    <script defer src="/home/town.js"></script>
   </head>
-  <body>
-    <div class="page-shell">
-      <header class="site-header">
-        <a class="brand" href="#top" aria-label="K2G LLC home">
-          <span class="brand-logo-wrap">
-            <img
-              class="brand-logo brand-logo-symbol"
-              src="./k2g-symbol.png"
-              alt="K2G LLC logo"
-              width="1254"
-              height="1254"
+  <body class="static">
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <clipPath id="cA"><path d="M100 0H900V900H100z" /></clipPath>
+        <clipPath id="cB">
+          <path d="M0 704 180 571 500 571 500 592 900 592V960H0z" />
+        </clipPath>
+        <clipPath id="cC">
+          <path d="M300 250H700V706L440 826H395V560H475V417H300z" />
+        </clipPath>
+        <clipPath id="cD"><path d="M560 560H864V700H560z" /></clipPath>
+      </defs>
+    </svg>
+
+    <div id="top"></div>
+    <main id="track">
+      <i id="products" style="top: 252svh"></i
+      ><i id="apps" style="top: 252svh"></i
+      ><i id="cutecat" style="top: 252svh"></i
+      ><i id="pitchconnect" style="top: 400svh"></i
+      ><i id="papertrail" style="top: 580svh"></i
+      ><i id="kindoop" style="top: 715svh"></i
+      ><i id="laya" style="top: 850svh"></i
+      ><i id="aark" style="top: 985svh"></i>
+      <div id="stage">
+        <canvas
+          id="gl"
+          aria-label="A miniature hexagon town with a soccer field at its center"
+        ></canvas>
+        <div id="veil"></div>
+        <nav id="tl" aria-label="Apps by time of day"></nav>
+        <header>
+          <a class="brand" href="#track" aria-label="K2G Labs, back to top"
+            ><span class="logo" aria-hidden="true"
+              ><svg class="mk" viewBox="88 32 788 876">
+                <g
+                  stroke-width="70"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  fill="none"
+                >
+                  <g clip-path="url(#cA)">
+                    <path
+                      d="M132 520V315Q132 250 190 217L422 90Q482 58 542 90L773 217Q832 250 832 315V526"
+                    />
+                    <path d="M502 184 60 618M268 468 370 575" />
+                  </g>
+                  <g clip-path="url(#cC)" stroke-linecap="butt">
+                    <path
+                      d="M400 485C425 385 475 340 530 340C588 340 630 385 630 440C630 500 590 535 545 560C480 595 437 615 437 675C437 730 468 762 512 783L610 832"
+                    />
+                  </g>
+                  <g clip-path="url(#cB)">
+                    <path
+                      d="M132 560V645Q132 705 190 738L422 865Q482 897 542 865L773 738Q832 705 832 645V592"
+                    />
+                  </g>
+                  <g clip-path="url(#cD)"><path d="M636 621H840" /></g>
+                </g></svg
+              ><svg class="wd" viewBox="-1 0 558 100">
+                <g
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    transform="translate(0)"
+                    stroke-width="17"
+                    d="M9 9V91M65 9 12 62M35 42 67 91"
+                  />
+                  <path
+                    transform="translate(82)"
+                    stroke-width="17"
+                    d="M8 31C8 17 19 9 34 9C50 9 61 19 61 33C61 45 54 53 44 62L10 91H62"
+                  />
+                  <path
+                    transform="translate(159)"
+                    stroke-width="17"
+                    d="M73 25C66 14 56 9 44 9C23 9 9 26 9 50C9 74 23 91 44 91C62 91 75 79 75 56H48"
+                  />
+                  <path
+                    transform="translate(271)"
+                    stroke-width="13"
+                    d="M9 9V91H54"
+                  />
+                  <path
+                    transform="translate(340)"
+                    stroke-width="13"
+                    d="M58 36V91M58 63A25 27 0 1 0 8 63A25 27 0 1 0 58 63"
+                  />
+                  <path
+                    transform="translate(419)"
+                    stroke-width="13"
+                    d="M9 9V91M9 63A25 27 0 1 1 59 63A25 27 0 1 1 9 63"
+                  />
+                  <path
+                    transform="translate(496)"
+                    stroke-width="13"
+                    d="M47 46C43 39 36 36 28 36C17 36 9 41 9 49C9 58 17 61 28 63C40 65 48 69 48 78C48 87 39 91 28 91C18 91 11 88 7 80"
+                  />
+                </g></svg></span
+          ></a>
+          <nav aria-label="Main">
+            <a href="#app-list">Apps</a><a href="#services">Services</a
+            ><a href="#contact">Contact</a>
+          </nav>
+          <div id="clock">6:30 am</div>
+        </header>
+        <section class="pan" id="p0">
+          <div class="top">
+            <h1>We build<br />AI web apps<br />and mobile<br />products</h1>
+          </div>
+          <div style="display: grid; gap: 14px">
+            <p>
+              K2G Labs designs, ships and runs its own apps, and builds software
+              for founders and teams.
+            </p>
+            <div class="go">
+              <a class="btn" href="#contact">Start a project</a
+              ><a href="#app-list">See the apps</a>
+            </div>
+          </div>
+        </section>
+        <section class="pan">
+          <div class="top">
+            <h2>One Saturday<br />with K2G</h2>
+            <p>
+              Everything we make has a place in the same ordinary day. Keep
+              scrolling to move the clock.
+            </p>
+          </div>
+        </section>
+        <section class="pan" id="app-list">
+          <div class="top">
+            <div class="ti"><i class="ic" data-i="cat"></i><b>Mac</b></div>
+            <h2 class="cat-name">Cute Cat Pomodoro</h2>
+            <p>
+              Try a 10-second focus session. Tap the computer to pause or
+              resume, and watch the cat wake up.
+            </p>
+          </div>
+          <div style="display: grid; gap: 10px">
+            <div class="card">
+              <div class="r">
+                <div id="tt" role="timer">25:00</div>
+                <div class="btns">
+                  <button class="btn" id="tgo" style="background: #c44a1c">
+                    Start</button
+                  ><button class="btn q" id="trs">Reset</button>
+                </div>
+              </div>
+              <div class="btns" id="tln" style="margin-top: 10px">
+                <button class="btn q" data-m="25" aria-pressed="true">
+                  Focus 25</button
+                ><button class="btn q" data-m="5" aria-pressed="false">
+                  Break 5</button
+                ><button class="btn q" data-seconds="10" aria-pressed="false">
+                  Try 10s
+                </button>
+              </div>
+            </div>
+            <div class="go">
+              <a
+                href="https://apps.apple.com/us/app/cutecatpomodoro/id6797713392"
+                >Get it on the App Store</a
+              >
+            </div>
+          </div>
+        </section>
+        <section class="pan">
+          <div class="top">
+            <div class="ti">
+              <i class="ic" data-i="pitch"></i
+              ><b>Our flagship, on iPhone,<br />Android and web</b>
+            </div>
+            <h2 class="mark pitch">
+              <img src="/home/marks/pitch.png" alt="PitchConnect" />
+            </h2>
+            <p>
+              Join the yellow team. Tap a teammate to pass, then aim past the
+              keeper. How many can you score in five shots?
+            </p>
+          </div>
+          <div style="display: grid; gap: 12px">
+            <div class="card">
+              <div class="r">
+                <h3>Saturday pickup</h3>
+                <small>5-a-side demo</small>
+              </div>
+              <div id="slots"></div>
+              <div id="match" hidden>
+                <div id="aim">
+                  <button data-lane="-1">Left</button
+                  ><button data-lane="0">Center</button
+                  ><button data-lane="1">Right</button>
+                </div>
+                <div class="btns">
+                  <button class="btn q" id="pass">Pass</button
+                  ><button class="btn" id="shoot">Shoot</button>
+                </div>
+              </div>
+              <div class="r">
+                <span id="st" aria-live="polite">8 of 10 in</span
+                ><button class="btn" id="join">Take a spot</button>
+              </div>
+            </div>
+            <div class="go">
+              <a
+                href="https://apps.apple.com/us/app/pitchconnect-matchday/id6789032480"
+                >App Store</a
+              ><a
+                href="https://play.google.com/store/apps/details?id=com.kshitiz.matchday"
+                >Google Play</a
+              ><a href="https://pitch-connect.space">Web app</a>
+            </div>
+          </div>
+        </section>
+        <section class="pan">
+          <div class="top">
+            <div class="ti"><i class="ic" data-i="paper"></i><b>iPhone</b></div>
+            <h2 class="paper-name">PaperTrail</h2>
+            <p>
+              Tap the receipt to scan your purchases, then try setting a return
+              reminder.
+            </p>
+          </div>
+          <div style="display: grid; gap: 10px">
+            <div class="card">
+              <div class="r">
+                <h3 id="ph" aria-live="polite">Corner Hardware</h3>
+                <small>Sample receipt</small>
+              </div>
+              <ul id="pl">
+                <li>
+                  <span>Cordless drill<small>2-year warranty</small></span
+                  ><b>$89.00</b>
+                </li>
+                <li>
+                  <span>LED bulbs<small>Return within 30 days</small></span
+                  ><b>$12.50</b>
+                </li>
+                <li>
+                  <span>Paint roller<small>Return within 30 days</small></span
+                  ><b>$8.25</b>
+                </li>
+              </ul>
+              <button hidden class="btn q" id="remind" aria-pressed="false">
+                Set return reminder</button
+              ><button class="btn" id="scan" style="width: 100%">
+                Scan the receipt
+              </button>
+            </div>
+            <div class="go">
+              <a
+                href="https://apps.apple.com/us/app/papertrail-ai-purchasetracker/id6791447075"
+                >Get it on the App Store</a
+              >
+            </div>
+          </div>
+        </section>
+        <section class="pan">
+          <div class="top">
+            <div class="ti"><i class="ic" data-i="kind"></i><b>iPhone</b></div>
+            <h2 class="mark kindoop">
+              <img src="/home/marks/kindoop.png" alt="Kindoop" />
+            </h2>
+            <p>
+              Tap a free toy on the porch to request it and watch a neighbor
+              pick it up.
+            </p>
+          </div>
+          <div style="display: grid; gap: 10px">
+            <div class="card">
+              <div class="r">
+                <h3>Free on the porch</h3>
+                <small>Sample listings</small>
+              </div>
+              <ul id="kl" style="margin-bottom: 0"></ul>
+            </div>
+            <div class="go">
+              <a href="https://apps.apple.com/us/app/kindoop/id6801687483"
+                >Get it on the App Store</a
+              >
+            </div>
+          </div>
+        </section>
+        <section class="pan">
+          <div class="top">
+            <div class="ti">
+              <i class="ic" data-i="laya"></i><b>Coming soon to iPhone</b>
+            </div>
+            <h2 class="mark laya">
+              <img src="/home/marks/laya.svg" alt="Laya" />
+            </h2>
+            <p>
+              The garage door is up. Bring in one player at a time and build the
+              song as you go.
+            </p>
+          </div>
+          <div style="display: grid; gap: 10px">
+            <div class="card">
+              <div class="r" style="margin-bottom: 10px">
+                <h3>Build the band</h3>
+                <small>Turn your sound on</small>
+              </div>
+              <div class="btns" id="band">
+                <button
+                  class="btn q"
+                  aria-pressed="false"
+                  aria-label="Loop, Drums"
+                >
+                  <img src="/home/band/loop.webp" alt="" />Drums</button
+                ><button
+                  class="btn q"
+                  aria-pressed="false"
+                  aria-label="Riff, Bass"
+                >
+                  <img src="/home/band/riff.webp" alt="" />Bass</button
+                ><button
+                  class="btn q"
+                  aria-pressed="false"
+                  aria-label="Dot, Keys"
+                >
+                  <img src="/home/band/dot.webp" alt="" />Keys</button
+                ><button
+                  class="btn q"
+                  aria-pressed="false"
+                  aria-label="Shred, Lead"
+                >
+                  <img src="/home/band/shred.webp" alt="" />Lead
+                </button>
+              </div>
+              <p
+                id="jam"
+                aria-live="polite"
+                style="font-size: 16px; margin-top: 10px"
+              >
+                Tap a player to bring them in.
+              </p>
+            </div>
+            <div class="go">
+              <a href="https://laya.k2gllc.online/">Explore Laya</a>
+            </div>
+          </div>
+        </section>
+        <section class="pan">
+          <div class="top">
+            <div class="ti">
+              <i class="ic" data-i="aark"></i><b>Coming soon to Apple TV</b>
+            </div>
+            <h2 class="mark aark">
+              <img src="/home/marks/aark.webp" alt="Aark" />
+            </h2>
+            <p>
+              Tap the TV to pause a movie, or watch four channels at once and
+              tap a channel to select it.
+            </p>
+          </div>
+          <div style="display: grid; gap: 10px">
+            <div class="card">
+              <div class="r" style="margin-bottom: 10px">
+                <h3 id="ep">Movie night</h3>
+                <small>Demo content</small>
+              </div>
+              <div class="btns">
+                <button class="btn q" id="one" aria-pressed="true">Movie</button
+                ><button class="btn q" id="four" aria-pressed="false">
+                  Four at once</button
+                ><button class="btn q" id="aud">Next channel</button
+                ><button class="btn q" id="play">Pause</button>
+              </div>
+              <input
+                id="seek"
+                aria-label="Movie position"
+                type="range"
+                min="0"
+                max="100"
+                value="10"
+              />
+            </div>
+            <div class="go">
+              <a href="https://aark.k2gllc.online/"
+                >See more at aark.k2gllc.online</a
+              >
+            </div>
+          </div>
+        </section>
+        <section class="pan">
+          <div class="top">
+            <h2>Then the lights come on</h2>
+            <p>
+              Each app has its own address and its own hour. Drag the clock to
+              see the town at any time of day.
+            </p>
+          </div>
+          <div>
+            <label for="time" style="display: block; font-weight: 700"
+              >Time of day</label
+            ><input
+              type="range"
+              id="time"
+              min="360"
+              max="1320"
+              step="5"
+              value="1305"
             />
-          </span>
-          <span class="brand-copy">
-            <strong>K2G LLC</strong>
-            <span>AI-powered software consulting</span>
-          </span>
-        </a>
-
-        <nav class="site-nav" aria-label="Primary navigation">
-          <a href="#products">Products</a>
-          <a href="/apps/">All Apps</a>
-          <a href="#services">Services</a>
-          <a href="#company">Company</a>
-          <a href="#contact">Contact</a>
-        </nav>
-
-        <button
-          class="theme-toggle"
-          id="theme-toggle"
-          type="button"
-          aria-label="Toggle color theme"
-          aria-pressed="false"
-        >
-          <span class="theme-toggle-track">
-            <span class="theme-icon theme-icon-sun" aria-hidden="true">Light</span>
-            <span class="theme-icon theme-icon-moon" aria-hidden="true">Dark</span>
-          </span>
-        </button>
-      </header>
-
-      <main id="top">
-        <section class="hero">
-          <div class="hero-copy" data-parallax data-parallax-speed="0.12">
-            <div class="eyebrow">
-              <span></span>
-              Parent company for product and consulting work
-            </div>
-            <h1>Building sharp AI web apps and mobile products under one brand.</h1>
-            <p class="hero-text">
-              K2G LLC is the parent company behind Pitch Connect, Matchday, and
-              PaperTrail. We design and ship modern software for real-world use
-              cases across consumer apps, operations, and AI-assisted workflows.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#products">Explore products</a>
-              <a class="button button-secondary" href="#contact">Talk to K2G</a>
-            </div>
-            <ul class="hero-metrics" aria-label="Company highlights">
-              <li>
-                <strong>3</strong>
-                <span>active products</span>
-              </li>
-              <li>
-                <strong>iOS + Web</strong>
-                <span>delivery focus</span>
-              </li>
-              <li>
-                <strong>AI-native</strong>
-                <span>product strategy</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="hero-panel" data-parallax data-parallax-speed="-0.08">
-            <span class="hero-orb hero-orb-a" aria-hidden="true"></span>
-            <span class="hero-orb hero-orb-b" aria-hidden="true"></span>
-            <div class="hero-card hero-card-primary">
-              <p>K2G LLC builds software that feels useful on day one.</p>
-              <strong>AI-powered web and mobile products for real-world teams and workflows</strong>
-            </div>
-            <div class="hero-grid">
-              <article class="mini-card">
-                <span>01</span>
-                <h2>AI web apps</h2>
-                <p>Customer products and internal tools designed around automation, speed, and clarity.</p>
-              </article>
-              <article class="mini-card">
-                <span>02</span>
-                <h2>Mobile products</h2>
-                <p>iOS-first experiences built for real usage, clean flows, and reliable execution.</p>
-              </article>
-              <article class="mini-card">
-                <span>03</span>
-                <h2>Operational software</h2>
-                <p>Software for coordination, records, and day-to-day workflows that need less friction.</p>
-              </article>
-              <article class="mini-card pulse">
-                <span>04</span>
-                <h2>Fast delivery</h2>
-                <p>Focused product builds with practical engineering, tight iteration, and visible polish.</p>
-              </article>
-            </div>
           </div>
         </section>
-
-        <section class="signal-bar" aria-label="Capabilities" data-parallax data-parallax-speed="0.06">
-          <span>AI Workflow Design</span>
-          <span>iOS Product Engineering</span>
-          <span>Modern Web Applications</span>
-          <span>Rapid MVP Delivery</span>
-          <span>Product Strategy</span>
-        </section>
-
-        <section class="section section-products" id="products">
-          <div class="section-heading">
-            <p class="section-label">Products</p>
-            <h2>Current K2G portfolio</h2>
+        <section class="pan" id="p9">
+          <div class="top">
+            <h2>This plot is yours</h2>
             <p>
-              K2G LLC consolidates current app work into one parent brand while
-              leaving room for future launches and client engagements.
+              Sunday morning, and there is one space left in town. Tell us who
+              your app is for and what it should do, and we'll help you build
+              it.
             </p>
           </div>
-
-          <div class="product-grid">
-            <article class="product-card product-card-featured">
-              <div class="product-topline">
-                <span class="badge badge-alt">iOS App</span>
-                <a href="/apps/kindoop/">Kindoop App</a>
-              </div>
-              <img src="/apps/kindoop/icon.png" alt="Kindoop logo" style="width: 52px; height: 52px; border-radius: 13px; margin-top: 16px; margin-bottom: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
-              <h3 style="margin-top: 0;">Kindoop</h3>
-              <p>
-                A free, hyperlocal neighborhood marketplace for parents to pass along children's items. Designed for trust, quick AI-assisted listing, and local handoffs.
-              </p>
-              <ul>
-                <li><a class="inline-link" href="/apps/kindoop/">Explore Kindoop App</a></li>
-                <li><a class="inline-link" href="/apps/kindoop/support/">Kindoop Support</a></li>
-                <li><a class="inline-link" href="/apps/kindoop/privacy/">Privacy Policy</a></li>
-              </ul>
-            </article>
-
-            <article class="product-card">
-              <div class="product-topline">
-                <span class="badge">Live product</span>
-                <a href="https://pitch-connect.space" target="_blank" rel="noreferrer">
-                  pitch-connect.space
-                </a>
-              </div>
-              <h3>Pitch Connect</h3>
-              <p>
-                A platform built around football and community coordination,
-                bringing together scheduling, participation, communication, and
-                club operations in one experience.
-              </p>
-              <ul>
-                <li>Community and sports coordination</li>
-                <li>Mobile-first product thinking</li>
-                <li>Operational workflows at scale</li>
-              </ul>
-            </article>
-
-            <article class="product-card">
-              <div class="product-topline">
-                <span class="badge badge-alt">Mobile App</span>
-                <a href="/apps/matchday/">Matchday App</a>
-              </div>
-              <h3>Matchday</h3>
-              <p>
-                A focused sports app experience designed around match logistics,
-                organization, and real-time utility for teams and communities.
-              </p>
-              <ul>
-                <li><a class="inline-link" href="/apps/matchday/">Explore Matchday App</a></li>
-                <li>Sports coordination use cases</li>
-                <li>Built for day-of-event workflows</li>
-              </ul>
-            </article>
-
-            <article class="product-card">
-              <div class="product-topline">
-                <span class="badge badge-alt">iOS App</span>
-                <a href="/apps/papertrail/">PaperTrail App</a>
-              </div>
-              <h3>PaperTrail</h3>
-              <p>
-                An operations-oriented iOS app for receipt and warranty workflows,
-                designed to reduce friction with Vision OCR capture, item grouping,
-                and on-device privacy.
-              </p>
-              <ul>
-                <li><a class="inline-link" href="/apps/papertrail/support/">PaperTrail Support & FAQ</a></li>
-                <li><a class="inline-link" href="/apps/papertrail/privacy/">PaperTrail Privacy Policy</a></li>
-              </ul>
-            </article>
-
-            <article class="product-card">
-              <div class="product-topline">
-                <span class="badge badge-alt">macOS App</span>
-                <a href="/apps/cutecatpomodoro/">Cute Cat Pomodoro App</a>
-              </div>
-              <img src="/apps/cutecatpomodoro/icon.png" alt="Cute Cat Pomodoro icon" style="width: 48px; height: 48px; border-radius: 12px; margin-top: 16px; margin-bottom: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
-              <h3 style="margin-top: 0;">Cute Cat Pomodoro</h3>
-              <p>
-                A native macOS focus timer designed to feel calm, compact,
-                and delightful with a menu-bar countdown that stays out of your way.
-              </p>
-              <ul>
-                <li><a class="inline-link" href="/apps/cutecatpomodoro/support/">Cute Cat Pomodoro Support & FAQ</a></li>
-                <li><a class="inline-link" href="/apps/cutecatpomodoro/privacy/">Cute Cat Pomodoro Privacy Policy</a></li>
-              </ul>
-            </article>
-
-            <article class="product-card">
-              <div class="product-topline">
-                <span class="badge badge-alt">Apple TV App</span>
-                <a href="https://aark.k2gllc.online/">aark.k2gllc.online</a>
-              </div>
-              <h3>Aark</h3>
-              <p>
-                An IPTV player for Apple TV, currently in testing. Bring your own
-                playlist to browse the guide, watch up to four live channels at
-                once, and pick up movies and series where you left off.
-              </p>
-              <ul>
-                <li><a class="inline-link" href="https://aark.k2gllc.online/support/">Aark Support</a></li>
-                <li><a class="inline-link" href="https://aark.k2gllc.online/privacy/">Aark Privacy Policy</a></li>
-              </ul>
-            </article>
+          <div class="go">
+            <a class="btn" href="#contact">Start a project</a
+            ><a href="#services">See what we build</a>
           </div>
         </section>
+        <div id="labs"></div>
+        <div id="hint">Tap an app, drag to spin, or scroll on</div>
+      </div>
+    </main>
 
-        <section class="section section-services" id="services">
-          <div class="section-heading">
-            <p class="section-label">Services</p>
-            <h2>What K2G LLC offers</h2>
-            <p>
-              Alongside its own products, K2G LLC operates as a software
-              consulting company for modern AI-powered web and mobile builds.
-            </p>
-          </div>
-
-          <div class="services-grid">
-            <article class="service-card">
-              <h3>AI-powered web apps</h3>
-              <p>
-                Customer-facing products, internal dashboards, and workflow tools
-                shaped around automation, intelligence, and speed.
-              </p>
-            </article>
-            <article class="service-card">
-              <h3>Mobile app development</h3>
-              <p>
-                Native-feeling iOS experiences with strong UX, clean architecture,
-                and real-world product execution.
-              </p>
-            </article>
-            <article class="service-card">
-              <h3>Rapid MVP and product iteration</h3>
-              <p>
-                Fast validation cycles for founders and operators who need
-                software shipped, refined, and improved quickly.
-              </p>
-            </article>
-            <article class="service-card">
-              <h3>Product and brand transition support</h3>
-              <p>
-                Company-facing software presence that supports client confidence,
-                App Store positioning, and long-term brand clarity.
-              </p>
-            </article>
-            <article class="service-card">
-              <h3>Responsive product experiences</h3>
-              <p>
-                Interfaces tuned for desktop, tablet, and mobile so the product
-                stays useful and polished across real usage contexts.
-              </p>
-            </article>
-          </div>
-        </section>
-
-        <section class="section section-company" id="company">
-          <div class="company-layout">
-            <div class="company-copy">
-              <p class="section-label">Company</p>
-              <h2>K2G LLC is the umbrella for product work, consulting, and future launches.</h2>
-              <p>
-                This site establishes K2G LLC as the formal business identity
-                behind the current product portfolio. It gives the company a
-                credible public presence ahead of moving platform and developer
-                representation from an individual profile to the LLC.
-              </p>
-            </div>
-
-            <div class="company-stack">
-              <article>
-                <span>Brand positioning</span>
-                <p>Parent company identity for products and consulting work.</p>
-              </article>
-              <article>
-                <span>Operational clarity</span>
-                <p>One public-facing home for products, services, and outreach.</p>
-              </article>
-              <article>
-                <span>Growth ready</span>
-                <p>Structured to expand with new apps, case studies, and clients.</p>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section class="section cta-section" id="contact">
-          <div class="cta-panel">
-            <div>
-              <p class="section-label">Contact</p>
-              <h2>Ready to build under the K2G banner.</h2>
-              <p>
-                K2G LLC is available for AI-powered web apps, mobile app builds,
-                and product consulting. Reach us directly at
-                <a class="inline-link" href="mailto:contact@k2gllc.online">contact@k2gllc.online</a>.
-              </p>
-            </div>
-
-            <div class="cta-actions">
-              <a class="button button-primary" href="mailto:contact@k2gllc.online">
-                contact@k2gllc.online
-              </a>
-              <a class="button button-secondary" href="https://pitch-connect.space" target="_blank" rel="noreferrer">
-                Visit Pitch Connect
-              </a>
-            </div>
-          </div>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <p>© <span id="year"></span> K2G LLC. AI-powered web and mobile products.</p>
+    <section id="services">
+      <div class="hd" id="company">
+        <h2>What we build for clients</h2>
         <p>
-          <a class="inline-link" href="mailto:contact@k2gllc.online">contact@k2gllc.online</a>
+          K2G Labs runs its own products and works as a software consultancy.
+          What we learn shipping PitchConnect and the rest goes into the work we
+          do for you.
         </p>
+      </div>
+      <dl>
+        <div>
+          <dt>AI web apps</dt>
+          <dd>
+            Customer products, internal dashboards and workflow tools that take
+            over the repetitive parts of a job.
+          </dd>
+        </div>
+        <div>
+          <dt>Mobile apps</dt>
+          <dd>
+            iPhone, Android and Mac apps with clear flows, built for daily use
+            and released in the app stores.
+          </dd>
+        </div>
+        <div>
+          <dt>Operations software</dt>
+          <dd>
+            Tools for coordination, records and day-to-day work that should need
+            less effort.
+          </dd>
+        </div>
+        <div>
+          <dt>First versions, fast</dt>
+          <dd>
+            For founders and operators who need a product shipped, tested with
+            real users and improved quickly.
+          </dd>
+        </div>
+        <div>
+          <dt>Product and brand transitions</dt>
+          <dd>
+            Help with App Store positioning, a new name or a company site that
+            gives clients confidence.
+          </dd>
+        </div>
+        <div>
+          <dt>Every screen size</dt>
+          <dd>
+            Interfaces tuned for desktop, tablet and phone, so the product stays
+            useful wherever it is opened.
+          </dd>
+        </div>
+      </dl>
+    </section>
+    <section id="contact">
+      <div class="ask">
+        <div>
+          <h2>Have something to build?</h2>
+          <p>Tell us who it is for and what it should do.</p>
+          <div class="mail">
+            <a href="mailto:contact@k2gllc.online">contact@k2gllc.online</a
+            ><button class="btn" id="copy">Copy address</button>
+          </div>
+        </div>
+        <svg
+          viewBox="88 32 788 876"
+          stroke="#5b4fb0"
+          aria-hidden="true"
+          style="width: 100%"
+        >
+          <g
+            stroke-width="64"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+          >
+            <g clip-path="url(#cA)">
+              <path
+                d="M132 520V315Q132 250 190 217L422 90Q482 58 542 90L773 217Q832 250 832 315V526"
+              />
+              <path d="M502 184 60 618M268 468 370 575" />
+            </g>
+            <g clip-path="url(#cC)" stroke-linecap="butt">
+              <path
+                d="M400 485C425 385 475 340 530 340C588 340 630 385 630 440C630 500 590 535 545 560C480 595 437 615 437 675C437 730 468 762 512 783L610 832"
+              />
+            </g>
+            <g clip-path="url(#cB)">
+              <path
+                d="M132 560V645Q132 705 190 738L422 865Q482 897 542 865L773 738Q832 705 832 645V592"
+              />
+            </g>
+            <g clip-path="url(#cD)"><path d="M636 621H840" /></g>
+          </g>
+        </svg>
+      </div>
+      <div id="support" aria-label="Support and privacy">
+        <div>
+          <b>PitchConnect</b><a href="/apps/matchday/">Explore PitchConnect</a
+          ><a href="https://pitch-connect.space/contact/new">Get help</a
+          ><a href="https://pitch-connect.space/privacy">Privacy policy</a>
+        </div>
+        <div>
+          <b>Cute Cat Pomodoro</b
+          ><a href="/apps/cutecatpomodoro/">Explore Cute Cat Pomodoro</a
+          ><a href="/apps/cutecatpomodoro/support/">Get help</a
+          ><a href="/apps/cutecatpomodoro/privacy/">Privacy policy</a>
+        </div>
+        <div>
+          <b>PaperTrail</b><a href="/apps/papertrail/">Explore PaperTrail</a
+          ><a href="/apps/papertrail/support/">Get help</a
+          ><a href="/apps/papertrail/privacy/">Privacy policy</a>
+        </div>
+        <div>
+          <b>Kindoop</b><a href="/apps/kindoop/">Explore Kindoop</a
+          ><a href="/apps/kindoop/support/">Get help</a
+          ><a href="/apps/kindoop/privacy/">Privacy policy</a>
+        </div>
+        <div>
+          <b>Laya</b><a href="https://laya.k2gllc.online/">Explore Laya</a
+          ><a href="https://laya.k2gllc.online/support/">Get help</a
+          ><a href="https://laya.k2gllc.online/privacy/">Privacy policy</a>
+        </div>
+        <div>
+          <b>Aark</b><a href="https://aark.k2gllc.online/">Explore Aark</a
+          ><a href="https://aark.k2gllc.online/support/">Get help</a
+          ><a href="https://aark.k2gllc.online/privacy/">Privacy policy</a>
+        </div>
+      </div>
+      <footer>
+        <span class="logo" aria-hidden="true"
+          ><svg class="mk" viewBox="88 32 788 876">
+            <g
+              stroke-width="70"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              fill="none"
+            >
+              <g clip-path="url(#cA)">
+                <path
+                  d="M132 520V315Q132 250 190 217L422 90Q482 58 542 90L773 217Q832 250 832 315V526"
+                />
+                <path d="M502 184 60 618M268 468 370 575" />
+              </g>
+              <g clip-path="url(#cC)" stroke-linecap="butt">
+                <path
+                  d="M400 485C425 385 475 340 530 340C588 340 630 385 630 440C630 500 590 535 545 560C480 595 437 615 437 675C437 730 468 762 512 783L610 832"
+                />
+              </g>
+              <g clip-path="url(#cB)">
+                <path
+                  d="M132 560V645Q132 705 190 738L422 865Q482 897 542 865L773 738Q832 705 832 645V592"
+                />
+              </g>
+              <g clip-path="url(#cD)"><path d="M636 621H840" /></g>
+            </g></svg
+          ><svg class="wd" viewBox="-1 0 558 100">
+            <g
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                transform="translate(0)"
+                stroke-width="17"
+                d="M9 9V91M65 9 12 62M35 42 67 91"
+              />
+              <path
+                transform="translate(82)"
+                stroke-width="17"
+                d="M8 31C8 17 19 9 34 9C50 9 61 19 61 33C61 45 54 53 44 62L10 91H62"
+              />
+              <path
+                transform="translate(159)"
+                stroke-width="17"
+                d="M73 25C66 14 56 9 44 9C23 9 9 26 9 50C9 74 23 91 44 91C62 91 75 79 75 56H48"
+              />
+              <path
+                transform="translate(271)"
+                stroke-width="13"
+                d="M9 9V91H54"
+              />
+              <path
+                transform="translate(340)"
+                stroke-width="13"
+                d="M58 36V91M58 63A25 27 0 1 0 8 63A25 27 0 1 0 58 63"
+              />
+              <path
+                transform="translate(419)"
+                stroke-width="13"
+                d="M9 9V91M9 63A25 27 0 1 1 59 63A25 27 0 1 1 9 63"
+              />
+              <path
+                transform="translate(496)"
+                stroke-width="13"
+                d="M47 46C43 39 36 36 28 36C17 36 9 41 9 49C9 58 17 61 28 63C40 65 48 69 48 78C48 87 39 91 28 91C18 91 11 88 7 80"
+              />
+            </g></svg></span
+        ><span
+          >© 2027 K2G LLC. K2G Labs is our product and consulting brand.</span
+        ><a href="/apps/">All apps</a><a href="#track">Back to the morning</a>
       </footer>
-    </div>
-
-    <script src="./script.js"></script>
+    </section>
   </body>
-  </html>
+</html>
